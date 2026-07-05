@@ -47,6 +47,7 @@
     ├── App.config
     ├── Курсовой проект.csproj
     └── Properties/
+```
 
 ## Требования
 
