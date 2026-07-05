@@ -47,3 +47,19 @@
     ├── App.config
     ├── Курсовой проект.csproj
     └── Properties/
+
+## Требования
+
+Для запуска проекта необходимы:
+
+- операционная система Windows;
+- среда разработки Visual Studio;
+- установленный .NET Framework;
+- файл `mystem.exe`, используемый для лемматизации текста.
+
+## Как запустить проект
+
+1. Склонировать репозиторий:
+
+   ```bash
+   git clone https://github.com/USERNAME/REPOSITORY_NAME.git
